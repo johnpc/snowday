@@ -128,6 +128,7 @@ export type Database = {
       twin_days: {
         Args: {
           p_alert_points: number;
+          p_complete_only?: boolean;
           p_district: string;
           p_include_unknown?: boolean;
           p_limit?: number;

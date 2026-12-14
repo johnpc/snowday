@@ -100,6 +100,13 @@ test("twin days panel shows real past mornings for Tecumseh with their outcome",
   expect(await rows.count()).toBeGreaterThanOrEqual(5);
   await expect(rows.first()).toContainText(/20(1|2)\d/); // a real past year
   await expect(page.getByTestId("twins-summary")).toContainText(/History covers \d+ winters since 2014/);
+  // Default scope is the fully checked winters: every row has a real outcome and a rate is shown.
+  await expect(page.getByTestId("scope-complete")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByTestId("twins-summary")).toContainText(/observed closure rate of \d+%/);
+  await expect(page.getByTestId("twins-table")).not.toContainText("no record");
+  await page.getByTestId("scope-all").click();
+  await expect(page.getByTestId("scope-all")).toHaveAttribute("aria-pressed", "true", { timeout: 30_000 });
+  await expect(page.getByTestId("twins-summary")).toContainText(/most similar past mornings on file/);
   await page.getByTestId("twins-method").locator("summary").click();
   await expect(page.getByTestId("twins-method")).toContainText("distance = sqrt(");
   await expect(page.getByTestId("twins-method")).toContainText("USC00208080");

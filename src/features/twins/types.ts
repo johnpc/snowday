@@ -50,8 +50,15 @@ export interface TwinQuery {
   weekday: number;
 }
 
+export type TwinScope = "complete" | "all";
+
 export interface TwinsResponse {
   query: TwinQuery;
+  /** "complete": only winters where every morning has a known decision; "all": every winter on file. */
+  scope: TwinScope;
+  completeSeasons: number[];
+  /** Closest morning in scope that was a closure, even if outside the top twins. */
+  nearestClosure: TwinDay | null;
   twins: TwinDay[];
   coverage: SeasonCoverage[];
   /** True when some rows have decision "unknown" because the record for that season is not loaded. */
