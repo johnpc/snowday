@@ -1,1 +1,201 @@
-{ "district": "tecumseh-mi", "decisions": [], "seasonCoverage": [] }
+{
+  "district": "tecumseh-mi",
+  "status": "interim",
+  "generated": "2026-12-13",
+  "decisions": [
+    {
+      "date": "2015-02-02",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "Groundhog Day blizzard (>1 ft). Daily Telegram: \"All Lenawee County schools announced on Sunday that they would be closed.\" Tecumseh Herald (Feb 5 capture): \"Area schools were closed Monday\".",
+      "source": "https://web.archive.org/web/20150301id_/http://www.lenconnect.com/article/20150202/NEWS/150209915",
+      "confidence": "high"
+    },
+    {
+      "date": "2015-02-04",
+      "decision": "delayed",
+      "reason": "snow",
+      "note": "Tecumseh Herald homepage (captured 2015-02-05): \"Tecumseh Public Schools announced a two-hour delay Wednesday morning\" after second storm Tue night into Wed.",
+      "source": "https://web.archive.org/web/20150205/http://www.tecumsehherald.com/",
+      "confidence": "high"
+    },
+    {
+      "date": "2019-01-28",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "Daily Telegram (Jan 30, 2019): TPS board met \"despite severe weather which required a cancellation of classes that Monday\".",
+      "source": "https://web.archive.org/web/20190130/http://www.lenconnect.com/",
+      "confidence": "high"
+    },
+    {
+      "date": "2019-01-30",
+      "decision": "closed",
+      "reason": "cold",
+      "note": "Polar vortex. Daily Telegram Jan 30, 2019: \"Addison, Adrian, Blissfield, Britton Deerfield, Clinton, Hudson, Lenawee Christian, the LISD, Madison, Morenci, Onsted, St. Stephen Lutheran and Tecumseh schools as of Tuesday afternoon declared canceled classes Wednesday and Thursday.\"",
+      "source": "https://web.archive.org/web/20190201id_/https://www.lenconnect.com/news/20190130/schools-to-remain-closed-through-bitter-wind-chill-temperatures",
+      "confidence": "high"
+    },
+    {
+      "date": "2019-01-31",
+      "decision": "closed",
+      "reason": "cold",
+      "note": "Polar vortex. Daily Telegram \"Polar vortex 2019\" roundup: \"Lenawee County school closings through Thursday, Jan. 31 \u2014 ... Tecumseh ...\"; Jan 30 article confirms Wednesday and Thursday cancellations.",
+      "source": "https://web.archive.org/web/20190201id_/https://www.lenconnect.com/news/20190129/polar-vortex-2019-updated-at-215-am-wednesday",
+      "confidence": "high"
+    },
+    {
+      "date": "2021-02-16",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "13abc (WTVG) closings feed captured 2021-02-16 11:45 UTC: TECUMSEH (Lenawee, MI) \"Closed Tuesday\", posted 2021-02-15 17:36. Major snowstorm Feb 15-16.",
+      "source": "https://web.archive.org/web/20210216114525/https://www.13abc.com/weather/closings",
+      "confidence": "high"
+    },
+    {
+      "date": "2022-01-03",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "WTOL closings list captured 2022-01-03 15:40 UTC (10:40 EST Mon): Tecumseh \"Closed\", alongside Adrian and Lenawee Christian. First day back after winter break; Jan 2-3 snowstorm.",
+      "source": "https://web.archive.org/web/20220103154018/https://www.wtol.com/closings",
+      "confidence": "high"
+    },
+    {
+      "date": "2022-02-02",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "Feb 2-3, 2022 winter storm. 13abc feed (captured 2022-02-02 23:26 UTC): TECUMSEH \"Closed Through Thursday the 3rd\" posted 2022-02-01 19:28. WTOL list captured 2022-02-02 03:19 UTC also shows Tecumseh \"Closed\".",
+      "source": "https://web.archive.org/web/20220202232625/https://www.13abc.com/weather/closings",
+      "confidence": "high"
+    },
+    {
+      "date": "2022-02-03",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "Same 13abc entry: TECUMSEH \"Closed Through Thursday the 3rd\". Not listed as closed Friday Feb 4 in the 2022-02-04 00:16 UTC capture (Adrian, BD, Morenci, Sand Creek were).",
+      "source": "https://web.archive.org/web/20220202232625/https://www.13abc.com/weather/closings",
+      "confidence": "high"
+    },
+    {
+      "date": "2023-01-25",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "WTOL closings list captured 2023-01-25 02:21 UTC (Tue evening): Tecumseh \"Closed\" with Addison, Adrian, Hudson, Lenawee Christian, Sand Creek; Lenawee ISD \"For Wednesday\". Jan 25, 2023 snowstorm.",
+      "source": "https://web.archive.org/web/20230125022127/https://www.wtol.com/closings",
+      "confidence": "high"
+    },
+    {
+      "date": "2023-02-22",
+      "decision": "closed",
+      "reason": "ice",
+      "note": "Feb 22-23, 2023 ice storm. Daily Telegram Feb 23: \"Many area schools have been closed since Wednesday including Tecumseh Public Schools which cited power outages, downed trees, and icy conditions\".",
+      "source": "https://web.archive.org/web/20230301id_/https://www.lenconnect.com/story/news/local/2023/02/23/lenawee-county-freezing-rain-ice-storm/69935758007/",
+      "confidence": "high"
+    },
+    {
+      "date": "2023-02-23",
+      "decision": "closed",
+      "reason": "ice",
+      "note": "Same article (published Thu Feb 23): TPS closed since Wednesday; ice storm power outages.",
+      "source": "https://web.archive.org/web/20230301id_/https://www.lenconnect.com/story/news/local/2023/02/23/lenawee-county-freezing-rain-ice-storm/69935758007/",
+      "confidence": "high"
+    },
+    {
+      "date": "2025-01-21",
+      "decision": "closed",
+      "reason": "cold",
+      "note": "Daily Telegram Jan 21, 2025 \"Frigid weather results in school closings...\": lists Tecumseh Public Schools among Lenawee districts closed Tuesday (arctic cold).",
+      "source": "https://web.archive.org/web/2025/https://www.lenconnect.com/story/weather/2025/01/21/arctic-weather-grips-lenawee-county-schools-close-warming-shelters-open/77848180007/",
+      "confidence": "high"
+    },
+    {
+      "date": "2025-01-22",
+      "decision": "closed",
+      "reason": "cold",
+      "note": "Daily Telegram Jan 22, 2025 (homecoming article): Lenawee districts saw \"extreme cold temperatures that resulted in school being closed Tuesday and Wednesday\" (Onsted cited explicitly). Tecumseh not named for Wednesday specifically; county-wide statement.",
+      "source": "https://web.archive.org/web/20250201id_/https://www.lenconnect.com/story/news/education/2025/01/22/winter-homecoming-season-continues-at-lenawee-county-high-schools/77875176007/",
+      "confidence": "medium"
+    }
+  ],
+  "seasonTotals": [],
+  "seasonCoverage": [
+    {
+      "season": "2014-15",
+      "dayLevel": false,
+      "entries": 2,
+      "note": "Partial: Daily Telegram + Tecumseh Herald homepage snapshots only for the Feb 1-4, 2015 storm. TV closing lists for this era (WDIV/WXYZ/13abc) are JS-rendered or Detroit-only in Wayback; no systematic day-level source. Herald/Daily Telegram sweep in progress."
+    },
+    {
+      "season": "2015-16",
+      "dayLevel": false,
+      "entries": 0,
+      "note": "No day-level data found yet; Herald/Daily Telegram homepage sweep in progress."
+    },
+    {
+      "season": "2016-17",
+      "dayLevel": false,
+      "entries": 0,
+      "note": "No day-level data found yet; Herald/Daily Telegram homepage sweep in progress."
+    },
+    {
+      "season": "2017-18",
+      "dayLevel": false,
+      "entries": 0,
+      "note": "No day-level data found yet; Herald/Daily Telegram homepage sweep in progress."
+    },
+    {
+      "season": "2018-19",
+      "dayLevel": false,
+      "entries": 3,
+      "note": "Partial: Jan 28 and Jan 30-31, 2019 confirmed from Daily Telegram articles. Other 2018-19 storm days (e.g. Feb 12, Nov 26-27 2018) not yet verified."
+    },
+    {
+      "season": "2019-20",
+      "dayLevel": false,
+      "entries": 0,
+      "note": "No day-level data found yet (WTOL list captures begin late 2019 but sparse). Sweep in progress."
+    },
+    {
+      "season": "2020-21",
+      "dayLevel": false,
+      "entries": 1,
+      "note": "Partial: 13abc closings-feed captures exist but only one storm day (Feb 16, 2021) was captured with a populated list. Many 2020-21 days were remote learning (COVID)."
+    },
+    {
+      "season": "2021-22",
+      "dayLevel": false,
+      "entries": 3,
+      "note": "Partial: WTOL + 13abc captures cover Jan 3 and Feb 2-3, 2022. Other possible days (e.g. Jan 24-26, 2022) not captured with Lenawee entries."
+    },
+    {
+      "season": "2022-23",
+      "dayLevel": false,
+      "entries": 3,
+      "note": "Partial: Jan 25 (WTOL list) and Feb 22-23 (ice storm, Daily Telegram) confirmed. Other days not yet verified."
+    },
+    {
+      "season": "2023-24",
+      "dayLevel": false,
+      "entries": 0,
+      "note": "No Tecumseh closure captured yet. WTOL/13abc Wayback captures for Jan 2024 storm days are JS shells (no list). MLive Jackson-area list for Jan 23, 2024 does not include Tecumseh."
+    },
+    {
+      "season": "2024-25",
+      "dayLevel": false,
+      "entries": 2,
+      "note": "Partial: Jan 21, 2025 (cold) confirmed via Daily Telegram. Other days (e.g. Jan 22, Feb 12-13, 2025) not yet verified."
+    },
+    {
+      "season": "2025-26",
+      "dayLevel": false,
+      "entries": 0,
+      "note": "No Tecumseh-specific record found yet. MLive Jackson-area lists (Dec 2, 2025; Jan 15, 21, 22, 2026) do not include Tecumseh; MLive Feb 19, 2026 snow-day-waiver article not yet retrieved."
+    }
+  ],
+  "notes": [
+    "INTERIM FILE: Wayback sweeps of Tecumseh Herald and Daily Telegram (lenconnect.com) homepages are still running; this file will be overwritten when they finish.",
+    "No season is day-level complete yet. Treat absence of a record as UNKNOWN, not as school-open.",
+    "Dates are the affected school day. Sources are Wayback (web.archive.org) URLs actually fetched, except where noted.",
+    "Negative evidence noted: 13abc 2022-02-04 00:16 UTC capture lists Adrian/BD/Morenci/Sand Creek closed Friday Feb 4, 2022 but Tecumseh only \"Closed Through Thursday the 3rd\".",
+    "Caution: \"Tecumseh Public Schools\" in Oklahoma generates many false search hits; all entries here were checked to be Lenawee County, MI (13abc feed tags county=Lenawee, state=MICHIGAN)."
+  ]
+}

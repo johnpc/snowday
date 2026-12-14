@@ -6,15 +6,11 @@ import type { Receipt } from "@/features/model/types";
 import { fmtPct } from "@/lib/units";
 import { TwinsMethod } from "./TwinsMethod";
 import { TwinsTable } from "./TwinsTable";
-import { summarize } from "./twinQuery";
+import { hasCompleteSeason, summarize } from "./twinQuery";
 import { useTwins } from "./useTwins";
 import type { TwinsResponse } from "./types";
 
 function Summary({ data, receipt, place }: { data: TwinsResponse; receipt: Receipt; place: Place }): ReactElement {
-  const s = summarize(data.twins);
-  const seasons = data.coverage.length;
-  const first = data.coverage[0]?.season_start;
-  const closures = data.coverage.reduce((a, c) => a + c.closed, 0);
   if (data.twins.length === 0) {
     return (
       <p className="text-sm text-slate-500" data-testid="twins-summary">
@@ -22,24 +18,37 @@ function Summary({ data, receipt, place }: { data: TwinsResponse; receipt: Recei
       </p>
     );
   }
+  const complete = hasCompleteSeason(data.coverage);
+  const s = summarize(data.twins, complete);
+  const short = place.label.replace(" Public Schools", "");
+  const first = data.coverage[0]?.season_start;
+  const closures = data.coverage.reduce((a, c) => a + c.closed, 0);
+  const delays = data.coverage.reduce((a, c) => a + c.delayed, 0);
   return (
     <div className="space-y-1" data-testid="twins-summary">
-      {s.known > 0 ? (
+      {s.rate !== null ? (
         <p className="text-lg">
-          On the <strong>{data.twins.length}</strong> most similar past mornings with a record, {place.label.replace(" Public Schools", "")}{" "}
-          closed <strong>{s.closed}</strong> time{s.closed === 1 ? "" : "s"}
-          {s.delayed > 0 && <> and delayed {s.delayed}</>}: an observed rate of <strong>{fmtPct(s.rate ?? 0)}</strong>, next to the
-          model&apos;s {fmtPct(receipt.probability)}.
+          On the <strong>{data.twins.length}</strong> most similar past mornings, {short} closed <strong>{s.closed}</strong> time
+          {s.closed === 1 ? "" : "s"}
+          {s.delayed > 0 && <> and delayed {s.delayed}</>}: an observed rate of <strong>{fmtPct(s.rate)}</strong>, next to the model&apos;s{" "}
+          {fmtPct(receipt.probability)}.
         </p>
       ) : (
         <p className="text-lg">
-          The {data.twins.length} most similar past mornings are below, but no closure record is loaded for them yet, so there is no
-          observed rate to compare with the model&apos;s {fmtPct(receipt.probability)}.
+          Of the <strong>{data.twins.length}</strong> most similar past mornings, <strong>{s.known}</strong>{" "}
+          {s.known === 1 ? "has" : "have"} a published decision on file
+          {s.known > 0 && (
+            <>
+              : {s.closed} closed{s.delayed > 0 && <>, {s.delayed} delayed</>}
+            </>
+          )}
+          . The rest are unrecorded, not open, so there is no observed rate to set beside the model&apos;s {fmtPct(receipt.probability)}{" "}
+          yet.
         </p>
       )}
       <p className="text-sm text-slate-600 dark:text-slate-400">
-        History covers {seasons} winters since {first}, {closures} recorded closures.{" "}
-        {data.includesUnknown && "Rows marked “no record” are seasons whose decisions have not been collected."}
+        History covers {data.coverage.length} winters since {first}: {closures} closures and {delays} delays on file so far, collected from
+        archived news and TV closing lists. Only announced closures get recorded, so a morning with no record is “no record”, never “open”.
       </p>
     </div>
   );

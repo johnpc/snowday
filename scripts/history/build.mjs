@@ -57,7 +57,8 @@ for (const y of seasons(src.firstSeason, lastWinter)) {
   const season = `${y}-${String(y + 1).slice(2)}`;
   for (let d = new Date(Date.UTC(y, 10, 15)); d <= new Date(Date.UTC(y + 1, 2, 31)); d.setUTCDate(d.getUTCDate() + 1)) {
     const iso = d.toISOString().slice(0, 10);
-    if (!isSchoolDay(iso)) continue;
+    // A recorded decision proves it was a school day, whatever the approximate break calendar says.
+    if (!isSchoolDay(iso) && !byDate.has(iso)) continue;
     const g = ghcn.get(iso) ?? {};
     const prev = ghcn.get(shift(iso, -1)) ?? {};
     const winStart = localToUtcMs(shift(iso, -1), 18, src.timeZone);

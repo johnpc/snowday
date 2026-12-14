@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { computeReceipt } from "@/features/model/model";
 import { advisory, makeBundle, makeHourly } from "@/features/model/fixtures";
 import {
+  hasCompleteSeason,
   summarize,
   twinQueryFromParams,
   twinQueryFromReceipt,
@@ -36,9 +37,19 @@ describe("twinQuery", () => {
     expect(twinQueryFromParams(new URLSearchParams("d=a&snow=1&alert=0&chill=1&high=1&wd=9"))).toBeNull();
   });
 
-  it("summarizes known decisions only", () => {
-    const s = summarize([{ decision: "closed" }, { decision: "open" }, { decision: "unknown" }, { decision: "delayed" }]);
-    expect(s).toEqual({ known: 3, closed: 1, delayed: 1, rate: 1 / 3 });
-    expect(summarize([{ decision: "unknown" }]).rate).toBeNull();
+  it("summarizes known decisions, with a rate only when a season is complete and enough twins are known", () => {
+    const twins = [
+      { decision: "closed" },
+      { decision: "open" },
+      { decision: "unknown" },
+      { decision: "delayed" },
+      { decision: "open" },
+      { decision: "closed" },
+    ];
+    expect(summarize(twins, true)).toEqual({ known: 5, closed: 2, delayed: 1, rate: 2 / 5 });
+    expect(summarize(twins, false).rate).toBeNull();
+    expect(summarize(twins.slice(0, 4), true).rate).toBeNull();
+    expect(hasCompleteSeason([{ school_days: 80, unknown: 80 }])).toBe(false);
+    expect(hasCompleteSeason([{ school_days: 80, unknown: 0 }])).toBe(true);
   });
 });

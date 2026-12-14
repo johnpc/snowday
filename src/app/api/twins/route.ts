@@ -18,8 +18,10 @@ export async function GET(request: Request): Promise<NextResponse> {
     p_limit: TWIN_COUNT,
   };
 
+  // Always true nearest neighbors. Filtering to recorded days first would return only closures when the
+  // record is sparse (only closures get announced), which would make every "observed rate" read 100%.
   const [known, coverage] = await Promise.all([
-    backend.rpc("twin_days", { ...args, p_include_unknown: false }),
+    backend.rpc("twin_days", { ...args, p_include_unknown: true }),
     backend
       .from("history_coverage")
       .select("season_start, school_days, closed, delayed, early_dismissal, unknown")
@@ -29,15 +31,8 @@ export async function GET(request: Request): Promise<NextResponse> {
   if (known.error) return NextResponse.json({ error: known.error.message }, { status: 502 });
   if (coverage.error) return NextResponse.json({ error: coverage.error.message }, { status: 502 });
 
-  let twins = known.data as TwinDay[];
-  let includesUnknown = false;
-  if (twins.length < TWIN_COUNT) {
-    const all = await backend.rpc("twin_days", { ...args, p_include_unknown: true });
-    if (all.error) return NextResponse.json({ error: all.error.message }, { status: 502 });
-    twins = all.data as TwinDay[];
-    includesUnknown = twins.some((t) => t.decision === "unknown");
-  }
-
+  const twins = known.data as TwinDay[];
+  const includesUnknown = twins.some((t) => t.decision === "unknown");
   const body: TwinsResponse = { query, twins, coverage: coverage.data as SeasonCoverage[], includesUnknown };
   return NextResponse.json(body, { headers: { "Cache-Control": "public, max-age=300" } });
 }
