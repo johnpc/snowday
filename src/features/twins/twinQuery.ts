@@ -53,6 +53,7 @@ export interface TwinSummary {
   known: number;
   closed: number;
   delayed: number;
+  remote: number;
   /** closed ÷ known, but only when at least one season is fully recorded (so "open" days exist in the data). */
   rate: number | null;
 }
@@ -62,8 +63,9 @@ export function summarize(twins: { decision: string }[], hasCompleteSeason: bool
   const known = twins.filter((t) => t.decision !== "unknown");
   const closed = known.filter((t) => t.decision === "closed").length;
   const delayed = known.filter((t) => t.decision === "delayed").length;
+  const remote = known.filter((t) => t.decision === "remote").length;
   const rate = hasCompleteSeason && known.length >= 5 ? closed / known.length : null;
-  return { known: known.length, closed, delayed, rate };
+  return { known: known.length, closed, delayed, remote, rate };
 }
 
 export function hasCompleteSeason(coverage: { school_days: number; unknown: number }[]): boolean {

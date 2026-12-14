@@ -28,7 +28,7 @@ export type TwinDay = Omit<
   decision_confidence: string | null;
 };
 
-export type Decision = "open" | "closed" | "delayed" | "early_dismissal" | "unknown";
+export type Decision = "open" | "closed" | "delayed" | "early_dismissal" | "remote" | "unknown";
 
 export interface SeasonCoverage {
   season_start: number;
@@ -36,6 +36,7 @@ export interface SeasonCoverage {
   closed: number;
   delayed: number;
   early_dismissal: number;
+  remote: number;
   unknown: number;
 }
 

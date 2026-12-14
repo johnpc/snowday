@@ -46,7 +46,7 @@ describe("twinQuery", () => {
       { decision: "open" },
       { decision: "closed" },
     ];
-    expect(summarize(twins, true)).toEqual({ known: 5, closed: 2, delayed: 1, rate: 2 / 5 });
+    expect(summarize(twins, true)).toEqual({ known: 5, closed: 2, delayed: 1, remote: 0, rate: 2 / 5 });
     expect(summarize(twins, false).rate).toBeNull();
     expect(summarize(twins.slice(0, 4), true).rate).toBeNull();
     expect(hasCompleteSeason([{ school_days: 80, unknown: 80 }])).toBe(false);

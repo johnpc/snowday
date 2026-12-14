@@ -6,6 +6,7 @@ const BADGE: Record<string, string> = {
   closed: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-100",
   delayed: "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-100",
   early_dismissal: "bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-100",
+  remote: "bg-violet-100 text-violet-800 dark:bg-violet-900 dark:text-violet-100",
   open: "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200",
   unknown: "bg-slate-50 text-slate-400 dark:bg-slate-900 dark:text-slate-500",
 };
@@ -13,6 +14,7 @@ const LABEL: Record<string, string> = {
   closed: "Closed",
   delayed: "Delayed",
   early_dismissal: "Early out",
+  remote: "Remote",
   open: "Open",
   unknown: "no record",
 };

@@ -24,14 +24,20 @@ function Summary({ data, receipt, place }: { data: TwinsResponse; receipt: Recei
   const first = data.coverage[0]?.season_start;
   const closures = data.coverage.reduce((a, c) => a + c.closed, 0);
   const delays = data.coverage.reduce((a, c) => a + c.delayed, 0);
+  const remotes = data.coverage.reduce((a, c) => a + c.remote, 0);
+  const completeSeasons = data.coverage
+    .filter((c) => c.school_days > 0 && c.unknown === 0)
+    .map((c) => `${c.season_start}-${String(c.season_start + 1).slice(2)}`);
   return (
     <div className="space-y-1" data-testid="twins-summary">
       {s.rate !== null ? (
         <p className="text-lg">
           On the <strong>{data.twins.length}</strong> most similar past mornings, {short} closed <strong>{s.closed}</strong> time
           {s.closed === 1 ? "" : "s"}
-          {s.delayed > 0 && <> and delayed {s.delayed}</>}: an observed rate of <strong>{fmtPct(s.rate)}</strong>, next to the model&apos;s{" "}
-          {fmtPct(receipt.probability)}.
+          {s.delayed > 0 && <>, delayed {s.delayed}</>}
+          {s.remote > 0 && <>, went remote {s.remote}</>}
+          {s.known < data.twins.length && <> ({data.twins.length - s.known} unrecorded)</>}: an observed closure rate of{" "}
+          <strong>{fmtPct(s.rate)}</strong>, next to the model&apos;s {fmtPct(receipt.probability)}.
         </p>
       ) : (
         <p className="text-lg">
@@ -40,6 +46,7 @@ function Summary({ data, receipt, place }: { data: TwinsResponse; receipt: Recei
           {s.known > 0 && (
             <>
               : {s.closed} closed{s.delayed > 0 && <>, {s.delayed} delayed</>}
+              {s.remote > 0 && <>, {s.remote} remote</>}
             </>
           )}
           . The rest are unrecorded, not open, so there is no observed rate to set beside the model&apos;s {fmtPct(receipt.probability)}{" "}
@@ -47,8 +54,11 @@ function Summary({ data, receipt, place }: { data: TwinsResponse; receipt: Recei
         </p>
       )}
       <p className="text-sm text-slate-600 dark:text-slate-400">
-        History covers {data.coverage.length} winters since {first}: {closures} closures and {delays} delays on file so far, collected from
-        archived news and TV closing lists. Only announced closures get recorded, so a morning with no record is “no record”, never “open”.
+        History covers {data.coverage.length} winters since {first}: {closures} closures, {delays} delays and {remotes} remote days on file,
+        from the district&apos;s own announcement feed plus archived news and TV closing lists.{" "}
+        {completeSeasons.length > 0
+          ? `Every school morning in ${completeSeasons.join(", ")} has been checked, so “Open” there means school was in session. Other seasons show “no record” for mornings nobody has verified.`
+          : "No season has been checked day by day yet, so a morning with no record is “no record”, never “open”."}
       </p>
     </div>
   );

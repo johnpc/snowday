@@ -108,6 +108,7 @@ export type Database = {
           delayed: number | null;
           district_slug: string | null;
           early_dismissal: number | null;
+          remote: number | null;
           school_days: number | null;
           season_start: number | null;
           unknown: number | null;

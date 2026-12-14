@@ -1,6 +1,6 @@
 {
   "district": "tecumseh-mi",
-  "status": "final",
+  "status": "final+feed",
   "generated": "2026-12-13",
   "decisions": [
     {
@@ -39,7 +39,7 @@
       "date": "2019-01-31",
       "decision": "closed",
       "reason": "cold",
-      "note": "Polar vortex. Daily Telegram \"Polar vortex 2019\" roundup: \"Lenawee County school closings through Thursday, Jan. 31 \u2014 ... Tecumseh ...\"; Jan 30 article confirms Wednesday and Thursday cancellations.",
+      "note": "Polar vortex. Daily Telegram \"Polar vortex 2019\" roundup: \"Lenawee County school closings through Thursday, Jan. 31 — ... Tecumseh ...\"; Jan 30 article confirms Wednesday and Thursday cancellations.",
       "source": "https://web.archive.org/web/20190201id_/https://www.lenconnect.com/news/20190129/polar-vortex-2019-updated-at-215-am-wednesday",
       "confidence": "high"
     },
@@ -68,6 +68,14 @@
       "confidence": "high"
     },
     {
+      "date": "2022-01-25",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "THS exam schedule post: 'Because of today's snow day' (Tue 1/25/2022) (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=29",
+      "confidence": "high"
+    },
+    {
       "date": "2022-02-02",
       "decision": "closed",
       "reason": "snow",
@@ -84,11 +92,67 @@
       "confidence": "high"
     },
     {
+      "date": "2022-02-04",
+      "decision": "remote",
+      "reason": "snow",
+      "note": "'Friday, February 4th will be a Distance Learning day for all K-12 students' after Wed/Thu closures (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=29",
+      "confidence": "high"
+    },
+    {
+      "date": "2022-02-17",
+      "decision": "remote",
+      "reason": "snow",
+      "note": "'With expected inclement weather on the way, TPS K-12 grades will move to distance learning on Thursday, February 17th' (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=28",
+      "confidence": "high"
+    },
+    {
+      "date": "2022-02-18",
+      "decision": "remote",
+      "reason": "snow",
+      "note": "'All K-12 students will have a Distance Learning day on Friday, February 18th' (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=28",
+      "confidence": "high"
+    },
+    {
+      "date": "2023-01-04",
+      "decision": "delayed",
+      "reason": "fog",
+      "note": "2-hour delay for Wednesday, January 4th, due to fog (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=20",
+      "confidence": "high"
+    },
+    {
+      "date": "2023-01-17",
+      "decision": "delayed",
+      "reason": "unknown",
+      "note": "2-hour delay today, January 17 (reason not stated) (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=20",
+      "confidence": "high"
+    },
+    {
       "date": "2023-01-25",
       "decision": "closed",
       "reason": "snow",
       "note": "WTOL closings list captured 2023-01-25 02:21 UTC (Tue evening): Tecumseh \"Closed\" with Addison, Adrian, Hudson, Lenawee Christian, Sand Creek; Lenawee ISD \"For Wednesday\". Jan 25, 2023 snowstorm.",
       "source": "https://web.archive.org/web/20230125022127/https://www.wtol.com/closings",
+      "confidence": "high"
+    },
+    {
+      "date": "2023-01-26",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "'It's another snow day! NO SCHOOL Thursday, January 26th' (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=19",
+      "confidence": "high"
+    },
+    {
+      "date": "2023-02-17",
+      "decision": "closed",
+      "reason": "ice",
+      "note": "'CLOSED today, February 17, due to icy conditions' (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=19",
       "confidence": "high"
     },
     {
@@ -108,6 +172,22 @@
       "confidence": "high"
     },
     {
+      "date": "2023-02-24",
+      "decision": "closed",
+      "reason": "ice",
+      "note": "'CLOSED Friday, February 24. All classes are canceled due to power and network outages' (ice-storm aftermath); THS warming center (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=18",
+      "confidence": "high"
+    },
+    {
+      "date": "2023-03-03",
+      "decision": "early_dismissal",
+      "reason": "snow",
+      "note": "THS and TMS moved to half-day Friday, March 3 'in anticipation of expected hazardous driving conditions'; elementary schedule unchanged (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=18",
+      "confidence": "high"
+    },
+    {
       "date": "2023-03-10",
       "decision": "closed",
       "reason": "snow",
@@ -116,11 +196,59 @@
       "confidence": "high"
     },
     {
+      "date": "2024-01-12",
+      "decision": "early_dismissal",
+      "reason": "snow",
+      "note": "Half-day schedule for ALL students Friday, January 12, 2024 because of expected winter weather beginning Friday afternoon (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=11",
+      "confidence": "high"
+    },
+    {
+      "date": "2024-01-16",
+      "decision": "closed",
+      "reason": "cold",
+      "note": "NO SCHOOL Tuesday, January 16: dangerously low temps overnight and icy road conditions (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=11",
+      "confidence": "high"
+    },
+    {
       "date": "2024-01-17",
       "decision": "closed",
       "reason": "snow",
       "note": "WTVG 13abc gsync-closings feed captured 2024-01-17 01:41 UTC (Tue evening): TECUMSEH \"Closed Wednesday\" posted 2024-01-16, with Adrian, Blissfield, BD, Lenawee Christian, Morenci, Sand Creek. Jan 2024 snow/cold.",
       "source": "https://web.archive.org/web/20240117014133id_/https://www.13abc.com/pf/api/v3/content/fetch/gsync-closings?query=%7B%7D&_website=wtvg",
+      "confidence": "high"
+    },
+    {
+      "date": "2024-01-18",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "NO SCHOOL Thursday, January 18: snow and dangerous road conditions (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=11",
+      "confidence": "high"
+    },
+    {
+      "date": "2024-01-19",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "'Winter Break part two': extra snowfall and continued icy conditions, NO SCHOOL Friday, January 19 (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=11",
+      "confidence": "high"
+    },
+    {
+      "date": "2024-01-24",
+      "decision": "closed",
+      "reason": "ice",
+      "note": "NO SCHOOL Wednesday, January 24: dense fog and freezing rain at first bus run (had been a two-hour delay) (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=11",
+      "confidence": "high"
+    },
+    {
+      "date": "2024-12-16",
+      "decision": "delayed",
+      "reason": "fog",
+      "note": "Two-hour delay Monday, December 16 because of fog (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=6",
       "confidence": "high"
     },
     {
@@ -143,9 +271,17 @@
       "date": "2025-01-22",
       "decision": "closed",
       "reason": "cold",
-      "note": "Daily Telegram Jan 22, 2025 (homecoming article): Lenawee districts saw \"extreme cold temperatures that resulted in school being closed Tuesday and Wednesday\" (Onsted cited explicitly). Tecumseh not named for Wednesday specifically; county-wide statement.",
+      "note": "Daily Telegram Jan 22, 2025 (homecoming article): Lenawee districts saw \"extreme cold temperatures that resulted in school being closed Tuesday and Wednesday\" (Onsted cited explicitly). Tecumseh not named for Wednesday specifically; county-wide statement. Confirmed by district live feed post.",
       "source": "https://web.archive.org/web/20250201id_/https://www.lenconnect.com/story/news/education/2025/01/22/winter-homecoming-season-continues-at-lenawee-county-high-schools/77875176007/",
-      "confidence": "medium"
+      "confidence": "high"
+    },
+    {
+      "date": "2025-02-03",
+      "decision": "closed",
+      "reason": "fog",
+      "note": "Two-hour delay for fog, then 'Due to worsening conditions, Tecumseh Public Schools will be closed on Monday, February 3' (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=5",
+      "confidence": "high"
     },
     {
       "date": "2025-02-13",
@@ -153,6 +289,14 @@
       "reason": "snow",
       "note": "WTVG 13abc gsync-closings feed captured 2025-02-13 05:36 UTC: TECUMSEH \"Closed Thursday\" posted 2025-02-12, with Adrian, Blissfield, BD, Lenawee Christian, Lenawee ISD, Morenci, Sand Creek. Feb 12-13, 2025 snowstorm.",
       "source": "https://web.archive.org/web/20250213053605id_/https://www.13abc.com/pf/api/v3/content/fetch/gsync-closings?query=%7B%7D&_website=wtvg",
+      "confidence": "high"
+    },
+    {
+      "date": "2026-01-15",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "'Thursday, January 15th. Tecumseh schools closed to due drifting snow and icy roads.' (district Apptegy live feed, year resolved from weekday + relative post age)",
+      "source": "https://www.tps.k12.mi.us/live-feed?page_no=3",
       "confidence": "high"
     }
   ],
@@ -209,36 +353,37 @@
     },
     {
       "season": "2021-22",
-      "dayLevel": false,
-      "entries": 3,
-      "note": "Partial. WTOL lists + WTVG feed (24 winter captures, 10 populated): Jan 3, Feb 2, Feb 3, 2022 closed. Negative: not listed closed Fri Feb 4 or Fri Feb 18, 2022 while other Lenawee districts were. Jan 24-26, 2022 storm not captured with Lenawee data."
+      "dayLevel": true,
+      "entries": 7,
+      "note": "COMPLETE (day-level): district Apptegy live feed (Victor Pratt era) posted every closure, delay and distance-learning day; every independent hit (WTOL, 13abc) is also in the feed."
     },
     {
       "season": "2022-23",
-      "dayLevel": false,
-      "entries": 4,
-      "note": "Partial. Jan 25, 2023 (WTOL list), Feb 22-23 (ice storm, Daily Telegram), Mar 10, 2023 (WTVG feed). WTVG feed had 52 winter captures, 9 populated; ice-storm days were not captured by the feed."
+      "dayLevel": true,
+      "entries": 10,
+      "note": "COMPLETE (day-level): district live feed, cross-checked with WTOL, 13abc feed and Daily Telegram; all independent hits present in the feed."
     },
     {
       "season": "2023-24",
-      "dayLevel": false,
-      "entries": 1,
-      "note": "Partial. Jan 17, 2024 closed (WTVG feed). Negative evidence: feed captures 2024-01-18 04:23Z (total 2, no MI), 2024-01-19 00:15Z (total 1), 2024-01-23 00:23Z (Bedford only) show no Tecumseh closure posted at those moments; MLive Jackson-area list for Jan 23, 2024 also lacks Tecumseh. 64 winter captures, 10 populated."
+      "dayLevel": true,
+      "entries": 6,
+      "note": "COMPLETE (day-level): district live feed; the one independent hit (13abc, Jan 17) is in the feed."
     },
     {
       "season": "2024-25",
       "dayLevel": false,
-      "entries": 4,
-      "note": "Partial. Jan 21 (Daily Telegram, high), Jan 22 (county-wide statement, medium), Feb 13, 2025 (WTVG feed, high); Jan 14, 2025 feed entry is LOW confidence (only entry in whole feed). WTVG feed switched to count-only responses ~Mar 2025; only 20 winter captures (4 populated)."
+      "entries": 6,
+      "note": "Partial. District live feed + 13abc feed + Daily Telegram merged, but the feed MISSED Feb 13, 2025 (13abc only), so absence of a record is not proof of school. Partial. Jan 21 (Daily Telegram, high), Jan 22 (county-wide statement, medium), Feb 13, 2025 (WTVG feed, high); Jan 14, 2025 feed entry is LOW confidence (only entry in whole feed). WTVG feed switched to count-only responses ~Mar 2025; only 20 winter captures (4 populated)."
     },
     {
       "season": "2025-26",
       "dayLevel": false,
-      "entries": 0,
-      "note": "GAP: WTVG feed captures (80) are count-only (no district names) all season; WTOL 2026 captures are JS shells; MLive Jackson-area lists (Dec 2, 2025; Jan 15, 21, 22, 26, 2026) do not include Tecumseh. Only datum: Tecumseh NOT among the 16 districts that had requested snow-day waivers as of Feb 11, 2026 (MLive). Tecumseh Herald homepage sweep (150 daily captures Nov 2025-Mar 2026) found no closing mentions. Zero day-level entries for this season."
+      "entries": 1,
+      "note": "Partial. New communications director; live feed has one closure post (Jan 15, 2026). 13abc archive is count-only from Mar 2025. GAP: WTVG feed captures (80) are count-only (no district names) all season; WTOL 2026 captures are JS shells; MLive Jackson-area lists (Dec 2, 2025; Jan 15, 21, 22, 26, 2026) do not include Tecumseh. Only datum: Tecumseh NOT among the 16 districts that had requested snow-day waivers as of Feb 11, 2026 (MLive). Tecumseh Herald homepage sweep (150 daily captures Nov 2025-Mar 2026) found no closing mentions. Zero day-level entries for this season."
     }
   ],
   "notes": [
+    "Dec 14 2026: merged the district's own Apptegy live feed (tps.k12.mi.us/live-feed, 686 posts back to Nov 2020, swept with Playwright). It is the primary record for 2021-22 onward and what the district mirrors to Facebook/X. Seasons 2021-22, 2022-23, 2023-24 are marked day-level complete; 2024-25 is not (feed missed Feb 13, 2025).",
     "SCOPE (per user, Dec 13): Tecumseh Public Schools posts closings to WTVG 13abc; seasons before ~2018-19 were de-prioritized. Incidental pre-2019 finds are retained.",
     "PRIMARY SOURCE: Wayback captures of the WTVG 13abc closings JSON feed (gsync-closings). Item-level data exists Oct 2020 - Feb 2025 (an empty list is a 307-byte response, so \"no closings at capture time\" is a real signal). From ~Mar 2025 the archived responses are count-only ({\"totalResults\":N}) with no district names, so 2025-26 cannot be reconstructed from it. Entries are tagged county=Lenawee, state=MICHIGAN, name=TECUMSEH.",
     "Feed captures are NOT daily (roughly 10-15 per winter month, often not on storm days). Therefore NO season is day-level complete; absence of a date here means UNKNOWN, not \"school open\". seasonCoverage.dayLevel is false for every season.",

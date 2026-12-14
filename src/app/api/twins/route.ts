@@ -24,7 +24,7 @@ export async function GET(request: Request): Promise<NextResponse> {
     backend.rpc("twin_days", { ...args, p_include_unknown: true }),
     backend
       .from("history_coverage")
-      .select("season_start, school_days, closed, delayed, early_dismissal, unknown")
+      .select("season_start, school_days, closed, delayed, early_dismissal, remote, unknown")
       .eq("district_slug", query.district)
       .order("season_start"),
   ]);
