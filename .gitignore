@@ -48,3 +48,6 @@ next-env.d.ts
 # playwright
 /playwright-report/
 /test-results/
+
+# raw history downloads (rebuild with npm run history:fetch)
+/data/raw/

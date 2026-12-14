@@ -89,3 +89,24 @@ test("a ZIP code outside the presets uses generic assumptions", async ({ page })
   await expect(page.getByTestId("sources")).toContainText(", CO ("); // NWS names the grid cell, not the ZIP
   await expect(page.getByTestId("sources")).toContainText("Grid BOU");
 });
+
+test("twin days panel shows real past mornings for Tecumseh with their outcome", async ({ page }) => {
+  await page.goto("/?day=1");
+  await waitForReceipt(page);
+  const twins = page.getByTestId("twins");
+  await expect(twins).toBeVisible();
+  await expect(page.getByTestId("twins-table")).toBeVisible({ timeout: 45_000 });
+  const rows = page.getByTestId("twins-table").locator("tbody tr");
+  expect(await rows.count()).toBeGreaterThanOrEqual(5);
+  await expect(rows.first()).toContainText(/20(1|2)\d/); // a real past year
+  await expect(page.getByTestId("twins-summary")).toContainText(/History covers \d+ winters since 2014/);
+  await page.getByTestId("twins-method").locator("summary").click();
+  await expect(page.getByTestId("twins-method")).toContainText("distance = sqrt(");
+  await expect(page.getByTestId("twins-method")).toContainText("USC00208080");
+});
+
+test("a ZIP code has no twin-day history and says so", async ({ page }) => {
+  await page.goto("/?zip=80401");
+  await waitForReceipt(page);
+  await expect(page.getByTestId("twins-none")).toContainText("No decision history is loaded for this location");
+});

@@ -10,6 +10,7 @@ import { Methodology } from "./Methodology";
 import { PlacePicker } from "./PlacePicker";
 import { ProbabilityDial } from "./ProbabilityDial";
 import { WindowTable } from "./WindowTable";
+import { TwinsPanel } from "@/features/twins/TwinsPanel";
 import { useCalculator } from "./useCalculator";
 
 export function Calculator(): ReactElement {
@@ -38,6 +39,7 @@ export function Calculator(): ReactElement {
             <ProbabilityDial receipt={selected} place={place} />
             <AlertList alerts={bundle.alerts} window={selected.window} />
             <FactorReceipt receipt={selected} assumptions={view.assumptions} />
+            <TwinsPanel receipt={selected} place={place} />
             <AssumptionsPanel place={place} assumptions={view.assumptions} update={view.update} />
             <WindowTable bundle={bundle} receipt={selected} />
             <DataSources bundle={bundle} />

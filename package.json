@@ -20,6 +20,10 @@
     "prepare": "husky"
   },
   "dependencies": {
+    "@aws-amplifygen3/auth-js": "^1.0.0",
+    "@aws-amplifygen3/backend-client-js": "^1.0.0",
+    "@aws-amplifygen3/db-js": "^1.0.0",
+    "@aws-amplifygen3/postgrest-js": "^1.0.0",
     "@tanstack/react-query": "^5.108.7",
     "next": "16.5.1",
     "react": "19.3.1",
