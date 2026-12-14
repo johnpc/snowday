@@ -37,7 +37,14 @@ export function useUrlState(): { state: UrlState; update: (patch: Patch) => void
   const update = useCallback(
     (patch: Patch) => {
       const next = new URLSearchParams(params.toString());
-      const keys: Record<keyof UrlState, string> = { district: "d", zip: "zip", day: "day", thresholdIn: "t", baseRate: "b", snowDaysUsed: "u" };
+      const keys: Record<keyof UrlState, string> = {
+        district: "d",
+        zip: "zip",
+        day: "day",
+        thresholdIn: "t",
+        baseRate: "b",
+        snowDaysUsed: "u",
+      };
       for (const [k, v] of Object.entries(patch) as [keyof UrlState, string | number | null][]) {
         if (v === null || v === "") next.delete(keys[k]);
         else next.set(keys[k], String(v));

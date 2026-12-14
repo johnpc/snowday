@@ -24,7 +24,9 @@ export function PlacePicker({ place, state, update }: Props): ReactElement {
           data-testid="district-select"
           className="rounded-md border border-slate-300 bg-transparent px-3 py-2 dark:border-slate-700"
           value={place.slug ?? ""}
-          onChange={(e) => update({ district: e.target.value || null, zip: null, thresholdIn: null, baseRate: null, snowDaysUsed: null, day: null })}
+          onChange={(e) =>
+            update({ district: e.target.value || null, zip: null, thresholdIn: null, baseRate: null, snowDaysUsed: null, day: null })
+          }
         >
           {DISTRICTS.map((d) => (
             <option key={d.slug} value={d.slug}>

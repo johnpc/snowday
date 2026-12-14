@@ -38,8 +38,7 @@ export function computeWindow(hourly: HourlyPoint[], schoolDay: string, timeZone
   const prior = hourly.filter((h) => between(Date.parse(h.time), priorStart, start));
   const snowing = inWindow.filter((h) => (h.snowMm ?? 0) > 0);
 
-  const sum = (rows: HourlyPoint[], key: "snowMm" | "iceMm"): number =>
-    rows.reduce((acc, h) => acc + (h[key] ?? 0), 0);
+  const sum = (rows: HourlyPoint[], key: "snowMm" | "iceMm"): number => rows.reduce((acc, h) => acc + (h[key] ?? 0), 0);
 
   return {
     start: start.toISOString(),

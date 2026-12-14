@@ -10,7 +10,10 @@ export function WindowTable({ bundle, receipt }: { bundle: ForecastBundle; recei
   const rows = windowHours(bundle.hourly, receipt.window);
   const fmt = (iso: string): string => formatLocal(iso, tz, { weekday: "short", hour: "numeric" });
   return (
-    <details className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900" data-testid="window-table">
+    <details
+      className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900"
+      data-testid="window-table"
+    >
       <summary className="cursor-pointer text-xl font-semibold">
         Hour by hour: {fmt(receipt.window.start)} → {fmt(receipt.window.end)}
       </summary>

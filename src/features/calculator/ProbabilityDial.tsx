@@ -14,7 +14,7 @@ function verdict(p: number): string {
 
 export function ProbabilityDial({ receipt, place }: { receipt: Receipt; place: Place }): ReactElement {
   const pct = Math.round(receipt.probability * 100);
-  const hue = Math.round(200 + (receipt.probability * 60)); // sky → violet as it rises
+  const hue = Math.round(200 + receipt.probability * 60); // sky → violet as it rises
   return (
     <section
       className="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900"
@@ -29,7 +29,8 @@ export function ProbabilityDial({ receipt, place }: { receipt: Receipt; place: P
       <p className="text-lg font-medium">{verdict(receipt.probability)}</p>
       <p className="mt-2 text-sm text-slate-500" data-testid="confidence">
         Confidence <strong className="uppercase">{receipt.confidence}</strong>: {receipt.confidenceWhy}.
-        {receipt.capped && ` Raw model output was ${fmtPct(receipt.probabilityRaw)}; we cap the display because a single human makes this call.`}
+        {receipt.capped &&
+          ` Raw model output was ${fmtPct(receipt.probabilityRaw)}; we cap the display because a single human makes this call.`}
       </p>
       <div className="mt-4 h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
         <div className="h-full rounded-full bg-sky-600 transition-all" style={{ width: `${pct}%` }} />

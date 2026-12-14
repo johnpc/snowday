@@ -2,7 +2,19 @@ import type { ReactElement } from "react";
 import type { Assumptions, Receipt } from "@/features/model/types";
 import { fmtPct, fmtPts, round } from "@/lib/units";
 
-function Row({ label, observed, points, formula, why }: { label: string; observed: string; points: number; formula: string; why: string }): ReactElement {
+function Row({
+  label,
+  observed,
+  points,
+  formula,
+  why,
+}: {
+  label: string;
+  observed: string;
+  points: number;
+  formula: string;
+  why: string;
+}): ReactElement {
   const tone = points > 0 ? "text-emerald-700 dark:text-emerald-400" : points < 0 ? "text-rose-700 dark:text-rose-400" : "text-slate-400";
   return (
     <li className="grid gap-1 py-3 sm:grid-cols-[1fr_auto]">
@@ -39,7 +51,8 @@ export function FactorReceipt({ receipt, assumptions }: { receipt: Receipt; assu
       </ul>
       <div className="mt-4 rounded-lg bg-slate-100 p-4 font-mono text-sm dark:bg-slate-800" data-testid="formula">
         <p>
-          total log-odds = {round(receipt.baseLogit, 2)} {receipt.factors.map((f) => `${f.points >= 0 ? "+" : "−"} ${Math.abs(round(f.points, 2))}`).join(" ")} ={" "}
+          total log-odds = {round(receipt.baseLogit, 2)}{" "}
+          {receipt.factors.map((f) => `${f.points >= 0 ? "+" : "−"} ${Math.abs(round(f.points, 2))}`).join(" ")} ={" "}
           <strong>{round(receipt.logit, 2)}</strong>
         </p>
         <p className="mt-1">

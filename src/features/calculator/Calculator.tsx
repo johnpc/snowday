@@ -29,7 +29,12 @@ export function Calculator(): ReactElement {
       <LoadState isLoading={view.isLoading} error={view.error}>
         {bundle && selected && (
           <>
-            <DayTabs receipts={receipts} selected={view.dayIndex} onSelect={(day) => view.update({ day })} timeZone={bundle.location.timeZone} />
+            <DayTabs
+              receipts={receipts}
+              selected={view.dayIndex}
+              onSelect={(day) => view.update({ day })}
+              timeZone={bundle.location.timeZone}
+            />
             <ProbabilityDial receipt={selected} place={place} />
             <AlertList alerts={bundle.alerts} window={selected.window} />
             <FactorReceipt receipt={selected} assumptions={view.assumptions} />

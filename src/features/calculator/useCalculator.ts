@@ -1,6 +1,6 @@
 "use client";
 import { useQuery } from "@tanstack/react-query";
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { DEFAULT_DISTRICT, districtBySlug, placeFromDistrict, placeFromZip } from "@/features/districts/districts";
 import type { Place } from "@/features/districts/types";
 import { fetchGeocode } from "@/features/forecast/forecastApi";
@@ -25,8 +25,19 @@ export interface CalculatorView {
   update: ReturnType<typeof useUrlState>["update"];
 }
 
-export function useCalculator(now: Date = new Date()): CalculatorView {
+/** Wall clock, refreshed each minute so the "next school day" rolls over without a reload. */
+function useNow(): Date {
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    const id = setInterval(() => setNow(new Date()), 60_000);
+    return () => clearInterval(id);
+  }, []);
+  return now;
+}
+
+export function useCalculator(): CalculatorView {
   const { state, update } = useUrlState();
+  const now = useNow();
   const district = districtBySlug(state.district) ?? (state.zip ? undefined : DEFAULT_DISTRICT);
 
   const geo = useQuery({
@@ -51,11 +62,12 @@ export function useCalculator(now: Date = new Date()): CalculatorView {
   const forecast = useForecast(place.lat, place.lon);
   const bundle = forecast.data;
 
+  const { thresholdIn, baseRate, snowDaysUsed } = assumptions;
   const receipts = useMemo(() => {
     if (!bundle) return [];
-    return upcomingSchoolDays(now, bundle.location.timeZone).map((day) => computeReceipt(bundle, day, assumptions, now));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [bundle, assumptions.thresholdIn, assumptions.baseRate, assumptions.snowDaysUsed, now.getTime()]);
+    const a: Assumptions = { thresholdIn, baseRate, snowDaysUsed };
+    return upcomingSchoolDays(now, bundle.location.timeZone).map((day) => computeReceipt(bundle, day, a, now));
+  }, [bundle, thresholdIn, baseRate, snowDaysUsed, now]);
 
   const dayIndex = Math.min(Math.max(0, state.day), Math.max(0, receipts.length - 1));
 

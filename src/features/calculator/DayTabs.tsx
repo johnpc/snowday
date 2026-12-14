@@ -20,9 +20,7 @@ export function DayTabs({ receipts, selected, onSelect }: Props): ReactElement {
           aria-pressed={i === selected}
           onClick={() => onSelect(i)}
           className={`rounded-full border px-4 py-1.5 text-sm transition ${
-            i === selected
-              ? "border-sky-600 bg-sky-600 text-white"
-              : "border-slate-300 hover:border-sky-400 dark:border-slate-700"
+            i === selected ? "border-sky-600 bg-sky-600 text-white" : "border-slate-300 hover:border-sky-400 dark:border-slate-700"
           }`}
         >
           {formatIsoDate(r.schoolDay)} · {fmtPct(r.probability)}
