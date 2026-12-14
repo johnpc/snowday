@@ -1,6 +1,6 @@
 {
   "district": "tecumseh-mi",
-  "status": "interim",
+  "status": "final",
   "generated": "2026-12-13",
   "decisions": [
     {
@@ -41,6 +41,14 @@
       "reason": "cold",
       "note": "Polar vortex. Daily Telegram \"Polar vortex 2019\" roundup: \"Lenawee County school closings through Thursday, Jan. 31 \u2014 ... Tecumseh ...\"; Jan 30 article confirms Wednesday and Thursday cancellations.",
       "source": "https://web.archive.org/web/20190201id_/https://www.lenconnect.com/news/20190129/polar-vortex-2019-updated-at-215-am-wednesday",
+      "confidence": "high"
+    },
+    {
+      "date": "2021-02-05",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "WTVG 13abc gsync-closings JSON feed captured 2021-02-05 17:51 UTC: TECUMSEH (Lenawee, MI) \"Closed Friday\", posted 2021-02-04 19:36; nine Lenawee districts listed.",
+      "source": "https://web.archive.org/web/20210205175119id_/https://www.13abc.com/pf/api/v3/content/fetch/gsync-closings?query=%7B%7D&_website=wtvg",
       "confidence": "high"
     },
     {
@@ -100,6 +108,30 @@
       "confidence": "high"
     },
     {
+      "date": "2023-03-10",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "WTVG 13abc gsync-closings feed captured 2023-03-10 12:15 UTC: TECUMSEH \"Closed Friday\" (with Adrian, Blissfield, Lenawee Christian, Morenci, Sand Creek). Mar 9-10, 2023 snowstorm.",
+      "source": "https://web.archive.org/web/20230310121547id_/https://www.13abc.com/pf/api/v3/content/fetch/gsync-closings?query=%7B%7D&_website=wtvg",
+      "confidence": "high"
+    },
+    {
+      "date": "2024-01-17",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "WTVG 13abc gsync-closings feed captured 2024-01-17 01:41 UTC (Tue evening): TECUMSEH \"Closed Wednesday\" posted 2024-01-16, with Adrian, Blissfield, BD, Lenawee Christian, Morenci, Sand Creek. Jan 2024 snow/cold.",
+      "source": "https://web.archive.org/web/20240117014133id_/https://www.13abc.com/pf/api/v3/content/fetch/gsync-closings?query=%7B%7D&_website=wtvg",
+      "confidence": "high"
+    },
+    {
+      "date": "2025-01-14",
+      "decision": "closed",
+      "reason": "unknown",
+      "note": "WTVG 13abc gsync-closings feed captured 2025-01-14 06:58 UTC: TECUMSEH \"Closed Tuesday\" posted 2025-01-13. CAUTION: it was the ONLY entry in the entire WTVG feed at that moment (totalResults 1), so this may be a district-specific, possibly non-weather closure. Verify before use.",
+      "source": "https://web.archive.org/web/20250114065837id_/https://www.13abc.com/pf/api/v3/content/fetch/gsync-closings?query=%7B%7D&_website=wtvg",
+      "confidence": "low"
+    },
+    {
       "date": "2025-01-21",
       "decision": "closed",
       "reason": "cold",
@@ -114,88 +146,106 @@
       "note": "Daily Telegram Jan 22, 2025 (homecoming article): Lenawee districts saw \"extreme cold temperatures that resulted in school being closed Tuesday and Wednesday\" (Onsted cited explicitly). Tecumseh not named for Wednesday specifically; county-wide statement.",
       "source": "https://web.archive.org/web/20250201id_/https://www.lenconnect.com/story/news/education/2025/01/22/winter-homecoming-season-continues-at-lenawee-county-high-schools/77875176007/",
       "confidence": "medium"
+    },
+    {
+      "date": "2025-02-13",
+      "decision": "closed",
+      "reason": "snow",
+      "note": "WTVG 13abc gsync-closings feed captured 2025-02-13 05:36 UTC: TECUMSEH \"Closed Thursday\" posted 2025-02-12, with Adrian, Blissfield, BD, Lenawee Christian, Lenawee ISD, Morenci, Sand Creek. Feb 12-13, 2025 snowstorm.",
+      "source": "https://web.archive.org/web/20250213053605id_/https://www.13abc.com/pf/api/v3/content/fetch/gsync-closings?query=%7B%7D&_website=wtvg",
+      "confidence": "high"
     }
   ],
-  "seasonTotals": [],
+  "seasonTotals": [
+    {
+      "season": "2025-26",
+      "closures": null,
+      "source": "https://web.archive.org/web/20260221171700/https://www.mlive.com/education/2026/02/over-a-dozen-michigan-schools-request-snow-day-waivers-during-harsh-winter.html",
+      "note": "MLive Feb 19, 2026: 16 waiver requests filed with MDE as of Feb 11, 2026 (districts exceeding the 6 forgiven days). Addison Community Schools (Lenawee) is listed; Tecumseh is NOT, implying TPS had used <= 6 weather days by Feb 11, 2026. Exact count unknown."
+    }
+  ],
   "seasonCoverage": [
     {
       "season": "2014-15",
       "dayLevel": false,
       "entries": 2,
-      "note": "Partial: Daily Telegram + Tecumseh Herald homepage snapshots only for the Feb 1-4, 2015 storm. TV closing lists for this era (WDIV/WXYZ/13abc) are JS-rendered or Detroit-only in Wayback; no systematic day-level source. Herald/Daily Telegram sweep in progress."
+      "note": "Out of requested scope (user: pre-2019 not needed). Two incidental entries (Feb 2, 2015 closure; Feb 4, 2015 two-hour delay) from Daily Telegram / Tecumseh Herald kept. No systematic source."
     },
     {
       "season": "2015-16",
       "dayLevel": false,
       "entries": 0,
-      "note": "No day-level data found yet; Herald/Daily Telegram homepage sweep in progress."
+      "note": "Out of scope / no source. WDIV/WXYZ/13abc closing pages of this era are JS-rendered or Detroit-only in Wayback."
     },
     {
       "season": "2016-17",
       "dayLevel": false,
       "entries": 0,
-      "note": "No day-level data found yet; Herald/Daily Telegram homepage sweep in progress."
+      "note": "Out of scope / no source."
     },
     {
       "season": "2017-18",
       "dayLevel": false,
       "entries": 0,
-      "note": "No day-level data found yet; Herald/Daily Telegram homepage sweep in progress."
+      "note": "Out of scope / no source."
     },
     {
       "season": "2018-19",
       "dayLevel": false,
       "entries": 3,
-      "note": "Partial: Jan 28 and Jan 30-31, 2019 confirmed from Daily Telegram articles. Other 2018-19 storm days (e.g. Feb 12, Nov 26-27 2018) not yet verified."
+      "note": "Partial: Jan 28 and Jan 30-31, 2019 confirmed from Daily Telegram articles. No list-type source exists in Wayback for this season (WTOL captures begin late 2019; WTVG feed begins Aug 2020). Other storm days unverified."
     },
     {
       "season": "2019-20",
       "dayLevel": false,
       "entries": 0,
-      "note": "No day-level data found yet (WTOL list captures begin late 2019 but sparse). Sweep in progress."
+      "note": "No Tecumseh record found. WTOL closings-list captures exist (Nov 2019-Mar 2020) but none with Lenawee entries; WTVG feed not yet archived. Treat as unknown."
     },
     {
       "season": "2020-21",
       "dayLevel": false,
-      "entries": 1,
-      "note": "Partial: 13abc closings-feed captures exist but only one storm day (Feb 16, 2021) was captured with a populated list. Many 2020-21 days were remote learning (COVID)."
+      "entries": 2,
+      "note": "Partial. WTVG feed: 54 winter captures, 13 with populated lists; Tecumseh closed Feb 5 and Feb 16, 2021. Feb 17, 2021 07:48 EST capture shows Monroe Co. closed but no Lenawee entries (Tecumseh likely open). Captures are not daily, so uncaptured storm days may exist. Much of Nov-Dec 2020 was remote learning (COVID)."
     },
     {
       "season": "2021-22",
       "dayLevel": false,
       "entries": 3,
-      "note": "Partial: WTOL + 13abc captures cover Jan 3 and Feb 2-3, 2022. Other possible days (e.g. Jan 24-26, 2022) not captured with Lenawee entries."
+      "note": "Partial. WTOL lists + WTVG feed (24 winter captures, 10 populated): Jan 3, Feb 2, Feb 3, 2022 closed. Negative: not listed closed Fri Feb 4 or Fri Feb 18, 2022 while other Lenawee districts were. Jan 24-26, 2022 storm not captured with Lenawee data."
     },
     {
       "season": "2022-23",
       "dayLevel": false,
-      "entries": 3,
-      "note": "Partial: Jan 25 (WTOL list) and Feb 22-23 (ice storm, Daily Telegram) confirmed. Other days not yet verified."
+      "entries": 4,
+      "note": "Partial. Jan 25, 2023 (WTOL list), Feb 22-23 (ice storm, Daily Telegram), Mar 10, 2023 (WTVG feed). WTVG feed had 52 winter captures, 9 populated; ice-storm days were not captured by the feed."
     },
     {
       "season": "2023-24",
       "dayLevel": false,
-      "entries": 0,
-      "note": "No Tecumseh closure captured yet. WTOL/13abc Wayback captures for Jan 2024 storm days are JS shells (no list). MLive Jackson-area list for Jan 23, 2024 does not include Tecumseh."
+      "entries": 1,
+      "note": "Partial. Jan 17, 2024 closed (WTVG feed). Negative evidence: feed captures 2024-01-18 04:23Z (total 2, no MI), 2024-01-19 00:15Z (total 1), 2024-01-23 00:23Z (Bedford only) show no Tecumseh closure posted at those moments; MLive Jackson-area list for Jan 23, 2024 also lacks Tecumseh. 64 winter captures, 10 populated."
     },
     {
       "season": "2024-25",
       "dayLevel": false,
-      "entries": 2,
-      "note": "Partial: Jan 21, 2025 (cold) confirmed via Daily Telegram. Other days (e.g. Jan 22, Feb 12-13, 2025) not yet verified."
+      "entries": 4,
+      "note": "Partial. Jan 21 (Daily Telegram, high), Jan 22 (county-wide statement, medium), Feb 13, 2025 (WTVG feed, high); Jan 14, 2025 feed entry is LOW confidence (only entry in whole feed). WTVG feed switched to count-only responses ~Mar 2025; only 20 winter captures (4 populated)."
     },
     {
       "season": "2025-26",
       "dayLevel": false,
       "entries": 0,
-      "note": "No Tecumseh-specific record found yet. MLive Jackson-area lists (Dec 2, 2025; Jan 15, 21, 22, 2026) do not include Tecumseh; MLive Feb 19, 2026 snow-day-waiver article not yet retrieved."
+      "note": "GAP: WTVG feed captures (80) are count-only (no district names) all season; WTOL 2026 captures are JS shells; MLive Jackson-area lists (Dec 2, 2025; Jan 15, 21, 22, 26, 2026) do not include Tecumseh. Only datum: Tecumseh NOT among the 16 districts that had requested snow-day waivers as of Feb 11, 2026 (MLive). Tecumseh Herald homepage sweep (150 daily captures Nov 2025-Mar 2026) found no closing mentions. Zero day-level entries for this season."
     }
   ],
   "notes": [
-    "INTERIM FILE: Wayback sweeps of Tecumseh Herald and Daily Telegram (lenconnect.com) homepages are still running; this file will be overwritten when they finish.",
-    "No season is day-level complete yet. Treat absence of a record as UNKNOWN, not as school-open.",
-    "Dates are the affected school day. Sources are Wayback (web.archive.org) URLs actually fetched, except where noted.",
-    "Negative evidence noted: 13abc 2022-02-04 00:16 UTC capture lists Adrian/BD/Morenci/Sand Creek closed Friday Feb 4, 2022 but Tecumseh only \"Closed Through Thursday the 3rd\".",
-    "Caution: \"Tecumseh Public Schools\" in Oklahoma generates many false search hits; all entries here were checked to be Lenawee County, MI (13abc feed tags county=Lenawee, state=MICHIGAN)."
+    "SCOPE (per user, Dec 13): Tecumseh Public Schools posts closings to WTVG 13abc; seasons before ~2018-19 were de-prioritized. Incidental pre-2019 finds are retained.",
+    "PRIMARY SOURCE: Wayback captures of the WTVG 13abc closings JSON feed (gsync-closings). Item-level data exists Oct 2020 - Feb 2025 (an empty list is a 307-byte response, so \"no closings at capture time\" is a real signal). From ~Mar 2025 the archived responses are count-only ({\"totalResults\":N}) with no district names, so 2025-26 cannot be reconstructed from it. Entries are tagged county=Lenawee, state=MICHIGAN, name=TECUMSEH.",
+    "Feed captures are NOT daily (roughly 10-15 per winter month, often not on storm days). Therefore NO season is day-level complete; absence of a date here means UNKNOWN, not \"school open\". seasonCoverage.dayLevel is false for every season.",
+    "Date mapping: 13abc statuses carry the weekday (\"Closed Tuesday\", \"Closed Through Thursday the 3rd\") and a posting timestamp, so the affected date is unambiguous. WTOL lists carry only \"Closed\"; the affected day was inferred from the capture time (evening captures -> next school day) and cross-checked with the weekday.",
+    "Secondary sources: WTOL (wtol.com/closings) server-rendered lists 2019-2023; Daily Telegram (lenconnect.com) articles via Wayback (live site is paywalled, HTTP 402); Tecumseh Herald homepage snapshots.",
+    "Negative evidence (WTVG feed): 2022-02-17 23:52Z lists Hudson + Lenawee Christian closed Fri Feb 18, 2022 but not Tecumseh; 2022-02-04 00:16Z lists Adrian/BD/Morenci/Sand Creek closed Fri Feb 4, 2022 but Tecumseh only \"Closed Through Thursday the 3rd\"; 2021-02-17 12:48Z lists Monroe Co. districts closed Wed Feb 17, 2021 with no Lenawee entries.",
+    "Non-weather closures were excluded by design; the 2025-01-14 entry is flagged low-confidence because it may be non-weather (it was the only closing in the entire WTVG feed that morning). Oct 2025 threat-related closures at the Oklahoma \"Tecumseh Public Schools\" are a different district and were ignored.",
+    "Search engines (Bing, DuckDuckGo) were unusable from this environment; Google News RSS worked for discovery, with links resolved via the batchexecute \"garturlreq\" method."
   ]
 }
