@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# amplify gen 3
+/.amplify/
+/amplify.local.json
+.secrets/
+
+# playwright
+/playwright-report/
+/test-results/

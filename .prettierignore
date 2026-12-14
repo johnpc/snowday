@@ -1,0 +1,8 @@
+.next
+.amplify
+node_modules
+coverage
+package-lock.json
+amplify.jsonc
+playwright-report
+test-results
