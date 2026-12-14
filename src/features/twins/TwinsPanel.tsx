@@ -15,6 +15,13 @@ function Summary({ data, receipt, place }: { data: TwinsResponse; receipt: Recei
   const seasons = data.coverage.length;
   const first = data.coverage[0]?.season_start;
   const closures = data.coverage.reduce((a, c) => a + c.closed, 0);
+  if (data.twins.length === 0) {
+    return (
+      <p className="text-sm text-slate-500" data-testid="twins-summary">
+        No history rows are loaded for this district yet.
+      </p>
+    );
+  }
   return (
     <div className="space-y-1" data-testid="twins-summary">
       {s.known > 0 ? (
